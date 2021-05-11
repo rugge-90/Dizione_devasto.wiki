@@ -13,6 +13,7 @@ Set-ItemProperty HKCU:\Console VirtualTerminalLevel -Type DWORD 1
 digita poi "pythone.exe main.py" e il programma dovrebbe partire
 
 MacOs:
+"Applicazioni", "Utilità", "Terminal."
 apri il terminale vai nella cartella dove hai li programma (cd /cartella/dove/hai/il/programma) poi digita:
-python main.py
+python main.py - se hai un errore "SyntaxError: invalid syntax" - installa da python.org l'ultima versione poi digita python e premi tab. Dovrebbe esserci python3.9 --> esegui python3.9 main.py - Il programma dovrebbe funzionare  
 
