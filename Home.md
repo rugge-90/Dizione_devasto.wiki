@@ -8,8 +8,7 @@ Fai il download del programma come "zip" e spacchetta il file dove preferisci (d
 A questo punto puoi anche eliminare lo zip: non ti servirà più. <br>
 Spacchettato vai nella cartella del progetto e premi ctrl + shift e il tasto destro del mouse, seleziona quindi "apri finestra powershell qui".
 
-Se vuoi vedere l'output colorato nel powershell (rosso o verde se hai sbagliato o meno):
-incolla: <br>
+Se vuoi vedere l'output colorato nel powershell (rosso o verde se hai sbagliato o meno) incolla: <br>
 Set-ItemProperty HKCU:\Console VirtualTerminalLevel -Type DWORD 1 <br>
 (questo passaggio serve solo la prima volta)
 
