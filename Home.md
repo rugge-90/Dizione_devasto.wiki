@@ -9,8 +9,8 @@ A questo punto puoi anche eliminare lo zip: non ti servirà più. <br>
 Spacchettato vai nella cartella del progetto e premi ctrl + shift e il tasto destro del mouse, seleziona quindi "apri finestra powershell qui".
 
 Se vuoi vedere l'output colorato nel powershell (rosso o verde se hai sbagliato o meno):
-incolla: 
-Set-ItemProperty HKCU:\Console VirtualTerminalLevel -Type DWORD 1
+incolla: <br>
+Set-ItemProperty HKCU:\Console VirtualTerminalLevel -Type DWORD 1 <br>
 (questo passaggio serve solo la prima volta)
 
 digita poi "pythone.exe main.py" (senza virgolette) e il programma dovrebbe partire
