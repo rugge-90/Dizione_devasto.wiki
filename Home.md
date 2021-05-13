@@ -1,7 +1,8 @@
 Welcome to the Dizione_devasto wiki!
 
-Installa Python se ne hai bisogno (https://www.python.org/downloads/) - se hai windows 10 apri powershell (cerca powershell nella barra di ricerca)
-digita "python" + invio e dovresti essere automaticamente inviato al download dal microsoft store
+Installa Python se ne hai bisogno - se hai windows 10 apri powershell (cerca powershell nella barra di ricerca)
+digita "python" + invio e dovresti essere automaticamente inviato al download dal microsoft store 
+In alternativa puoi scaricare python direttamente dal sito (https://www.python.org/downloads/)
 
 Fai il download del programma come "zip" e spacchetta il file dove preferisci (documenti etc.) 
 Spacchettato vai nella cartella del progetto e premi ctrl + shift e il tasto destro del mouse, seleziona quindi "apri finestra powershell qui".
