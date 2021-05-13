@@ -1,17 +1,19 @@
 Welcome to the Dizione_devasto wiki!
 
 Installa Python se ne hai bisogno - se hai windows 10 apri powershell (cerca powershell nella barra di ricerca)
-digita "python" + invio e dovresti essere automaticamente inviato al download dal microsoft store 
+digita "python" + invio e dovresti essere automaticamente inviato al download dal microsoft store. <br>
 In alternativa puoi scaricare python direttamente dal sito (https://www.python.org/downloads/)
 
-Fai il download del programma come "zip" e spacchetta il file dove preferisci (documenti etc.) 
+Fai il download del programma come "zip" e spacchetta il file dove preferisci (documenti etc.). <br>
+A questo punto puoi anche eliminare lo zip: non ti servirà più. <br>
 Spacchettato vai nella cartella del progetto e premi ctrl + shift e il tasto destro del mouse, seleziona quindi "apri finestra powershell qui".
+
 Se vuoi vedere l'output colorato nel powershell (rosso o verde se hai sbagliato o meno):
 incolla: 
 Set-ItemProperty HKCU:\Console VirtualTerminalLevel -Type DWORD 1
 (questo passaggio serve solo la prima volta)
 
-digita poi "pythone.exe main.py" e il programma dovrebbe partire
+digita poi "pythone.exe main.py" (senza virgolette) e il programma dovrebbe partire
 
 MacOs:
 "Applicazioni", "Utilità", "Terminal."
